@@ -1,12 +1,22 @@
-# Phiếu kết quả kiểm tra — CNTT1_IT104_S04_B05
+# Phiếu ghi kết quả kiểm
 
-Kết quả chấm lần 1 ngày 17/12/2026 là **87/100**. Bản sửa xử lý hai nhận xét trong ảnh chấm.
+Họ tên: Trần Đức Long
+Lớp: CNTT1
+Ngày kiểm: 18/12/2026
+Trình duyệt và phiên bản: Chrome 158.0.8127.108
 
-| Hạng mục | Kết quả kiểm tra bản sửa |
-| --- | --- |
-| Chữ gợi ý ô Họ tên | Đúng nguyên văn `Ví dụ: Lê Minh Thư`. |
-| Tệp nộp | `index.html` và `ket_qua_kiem.md` nằm cùng thư mục, sẵn sàng đặt ở gốc kho. |
-| Ràng buộc form | HTML khai báo họ tên tối thiểu 2 ký tự, email hợp lệ, mật khẩu tối thiểu 8 ký tự, số điện thoại gồm 10 chữ số bắt đầu bằng 0, số lượng từ 1 đến 3, ngày nhận và phương thức thanh toán bắt buộc. |
-| Điều hướng và nhãn | Các liên kết nội bộ và thuộc tính `for` trỏ tới ID có trong trang. |
+Ghi điều bạn đọc được trên máy của mình, không chép từ tài liệu hướng dẫn.
 
-Điểm chấm lại sẽ do hệ thống chấm xác nhận sau khi nộp lại.
+| Việc kiểm | Kết quả của tôi |
+|---|---|
+| `python kiem_tra.py`: số mục đạt trên tổng số mục | 65/65 mục đạt. |
+| Trình kiểm W3C: số lỗi, số cảnh báo | Chưa xác minh trên W3C. |
+| Gửi thử 1, để trống mọi ô: con trỏ dừng ở ô nào | Họ tên. |
+| Gửi thử 2, mật khẩu gõ 7 ký tự: con trỏ dừng ở ô nào | Mật khẩu. |
+| Gửi thử 3, điền đủ và đúng: thanh địa chỉ hiện gì sau khi bấm | Chrome mở trang lỗi khi truy cập file:///C:/dat-mua. URL gửi không có chuỗi truy vấn. |
+| Gửi thử 4, đổi tạm `method` thành `get` rồi gửi như lần 3: thanh địa chỉ hiện gì, mật khẩu có nằm trên đó không | Chrome mở trang lỗi. URL gửi bắt đầu bằng file:///C:/dat-mua? và có mat_khau=maytrang26 (mật khẩu thử). |
+| Ngăn Accessibility: số vùng và tên vai trò từng vùng | 5 vùng gồm banner, navigation, main, complementary, contentinfo. |
+| Ngăn Accessibility: tên của ô mật khẩu | Mật khẩu. |
+| Chế độ thiết bị 390 px và bề rộng 1280 px: có phải cuộn ngang không | Không. Chiều rộng nội dung lần lượt là 390 px và 1280 px. |
+
+Một điều tôi phải sửa sau khi kiểm (nếu có): Sửa chữ gợi ý ô Họ tên thành “Ví dụ: Lê Minh Thư”. Bản nộp dùng method="post".
