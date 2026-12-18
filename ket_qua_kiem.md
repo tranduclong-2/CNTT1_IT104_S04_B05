@@ -10,7 +10,7 @@ Ghi điều bạn đọc được trên máy của mình, không chép từ tài
 | Việc kiểm | Kết quả của tôi |
 |---|---|
 | `python kiem_tra.py`: số mục đạt trên tổng số mục | 65/65 mục đạt. |
-| Trình kiểm W3C: số lỗi, số cảnh báo | ... |
+| Trình kiểm W3C: số lỗi, số cảnh báo | Không có lỗi. |
 | Gửi thử 1, để trống mọi ô: con trỏ dừng ở ô nào | Họ tên. |
 | Gửi thử 2, mật khẩu gõ 7 ký tự: con trỏ dừng ở ô nào | Mật khẩu. |
 | Gửi thử 3, điền đủ và đúng: thanh địa chỉ hiện gì sau khi bấm | Chrome mở trang lỗi khi truy cập file:///C:/dat-mua. URL gửi không có chuỗi truy vấn. |
